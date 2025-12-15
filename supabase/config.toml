@@ -1,0 +1,7 @@
+project_id = "nzrmmogfmocmxeezazev"
+
+[functions.youtube-search]
+verify_jwt = false
+
+[functions.youtube-trending]
+verify_jwt = false
